@@ -1,0 +1,147 @@
+{
+  "title": "Lear’s Wrath",
+  "prompt": "How far is Lear alone responsible for the disorder in Act 1 Scene 1?",
+  "brief": "Break three shields. For each, connect a point to a quotation you collected, then choose a reading that explains its effect. One shield demands a counterargument.",
+  "positions": [
+    {
+      "label": "Largely agree",
+      "thesis": "Lear bears the greatest responsibility because he controls both the test and its penalties, even if others exploit them.",
+      "sides": [
+        "lear",
+        "others",
+        "lear"
+      ],
+      "roles": [
+        "Main argument",
+        "Concession",
+        "Return to Lear"
+      ]
+    },
+    {
+      "label": "Partly agree",
+      "thesis": "Lear creates the conditions for disorder, but the court’s values and the choices of others help turn his mistake into a crisis.",
+      "sides": [
+        "lear",
+        "others",
+        "either"
+      ],
+      "roles": [
+        "Lear’s part",
+        "Counterargument",
+        "Weigh the evidence"
+      ]
+    },
+    {
+      "label": "Largely disagree",
+      "thesis": "Lear makes damaging decisions, yet blaming him alone obscures the family pressures and rival ambitions already at work.",
+      "sides": [
+        "others",
+        "lear",
+        "others"
+      ],
+      "roles": [
+        "Shared responsibility",
+        "Concession",
+        "Wider causes"
+      ]
+    }
+  ],
+  "points": [
+    {
+      "id": "test",
+      "side": "lear",
+      "text": "Lear designs a public contest that rewards performance.",
+      "links": [
+        "most",
+        "map",
+        "nothingWill"
+      ],
+      "hint": "Look for his command, the competitive question or the rule that ties a reward to speech."
+    },
+    {
+      "id": "power",
+      "side": "lear",
+      "text": "Lear uses royal authority to shut down honest responses.",
+      "links": [
+        "nothingWill",
+        "dragon",
+        "better"
+      ],
+      "hint": "Use the warning to Cordelia or the clash between king and adviser."
+    },
+    {
+      "id": "insight",
+      "side": "lear",
+      "text": "Lear’s failure to recognise his own limits makes his judgement dangerous.",
+      "links": [
+        "slender",
+        "better",
+        "starts",
+        "dragon"
+      ],
+      "hint": "Find a challenge to Lear’s judgement, a description of his outbursts or his own threatening image."
+    },
+    {
+      "id": "flatter",
+      "side": "others",
+      "text": "The older sisters choose to intensify the contest.",
+      "links": [
+        "words",
+        "short"
+      ],
+      "hint": "Look for Goneril’s impossible claim or Regan’s bid to surpass her."
+    },
+    {
+      "id": "plan",
+      "side": "others",
+      "text": "The sisters’ private response gives the conflict a new direction.",
+      "links": [
+        "changes",
+        "heat",
+        "starts"
+      ],
+      "hint": "Listen to the sisters after Cordelia has gone."
+    },
+    {
+      "id": "family",
+      "side": "others",
+      "text": "Family relationships are already shaped by rank and property elsewhere at court.",
+      "links": [
+        "blush",
+        "law",
+        "away",
+        "portion"
+      ],
+      "hint": "Think of Gloucester’s treatment of Edmund or Burgundy’s marriage condition."
+    },
+    {
+      "id": "pressure",
+      "side": "others",
+      "text": "Cordelia’s directness adds to the confrontation, even if her honesty deserves respect.",
+      "links": [
+        "nothing"
+      ],
+      "hint": "Find the very short public reply with a respectful form of address."
+    }
+  ],
+  "readings": {
+    "most": "The superlative invites comparison. It is Lear who makes outdoing a sister the route to a larger share.",
+    "map": "The imperative and the prop let Lear stage his plan as a finished arrangement before anyone answers him.",
+    "nothingWill": "The repeated negative makes silence punishable by the loss of land. Lear alone sets that price.",
+    "dragon": "The royal dragon metaphor makes a dissenting voice sound like an intruder. Lear’s sense of power puts advice out of reach.",
+    "better": "Kent’s imperative turns sight into insight. By exiling the man who offers correction, Lear leaves his own judgement unchecked.",
+    "slender": "Regan’s adverb ever takes the problem beyond old age. A long failure of self-knowledge has reached a public crisis.",
+    "starts": "Regan cites a specific exile as proof of unpredictability. Lear’s outburst gives his daughters a reason to organise against him.",
+    "words": "The long speech that follows a claim of verbal inadequacy turns an impossible standard into a winning performance.",
+    "short": "The competitive comparison lets Regan outbid even a declaration of total devotion. She actively raises the pressure on Cordelia.",
+    "changes": "As soon as the court empties, praise turns to criticism. The switch makes an alliance against Lear imaginable.",
+    "heat": "Goneril’s modal verb must creates urgency. The sisters can now make their own hasty decisions outside the king’s control.",
+    "blush": "Gloucester makes his own shame part of a public introduction. The first father to put a child on display is on stage before Lear arrives.",
+    "law": "Legal diction ranks the sons of another household. The tension between affection and formal status predates the love test.",
+    "away": "Again makes separation sound routine. A father is already deciding his child’s fate in a conversation with someone else.",
+    "portion": "Burgundy makes the property a condition of taking Cordelia’s hand. Another courtier chooses to give a financial calculation the force of a family bond.",
+    "nothing": "A single stark negative offered before the court leaves Lear little room to save face, even though the address that follows is respectful."
+  },
+  "task": "Write three connected paragraphs and a short conclusion. Analyse a word or stage action in each paragraph, address the strongest objection to your position and explain why your final judgement still holds.",
+  "conclusion": "Would the disorder have followed if Lear had allowed honest disagreement? Return to the word alone in your final judgement."
+}

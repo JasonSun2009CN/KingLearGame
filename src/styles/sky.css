@@ -1,0 +1,547 @@
+.sky-screen {
+  --vh: 1vh;
+  --vh: 1dvh;
+  --card: min(15.1vw, calc(var(--vh) * 24.4), 265px);
+  --height: calc(var(--card) * 1.545);
+  min-height: calc(100vh - var(--top));
+  min-height: calc(100dvh - var(--top));
+  display: grid;
+  grid-template-rows: auto auto auto;
+  justify-items: center;
+  grid-template-columns: 100%;
+  align-content: space-evenly;
+  padding: 0 0 clamp(38px, 6.3vh, 86px);
+  overflow: hidden;
+  position: relative;
+}
+.sky-heading {
+  position: relative;
+  text-align: center;
+  text-shadow: 0 4px 18px #081c40a3;
+  margin-top: -1.6vh;
+}
+.sky-heading h1 {
+  font-weight: 600;
+  font-size: clamp(3.5rem, min(6.25vw, 9.3vh), 6.55rem);
+  letter-spacing: -0.037em;
+  line-height: 1.02;
+  margin: 0.055em 0 0.13em;
+  color: #fff9e9;
+  text-shadow:
+    0 3px 2px #0a305245,
+    0 3px 18px #051e475e;
+}
+.sky-heading p {
+  font-size: clamp(1rem, 1.26vw, 1.32rem);
+  font-weight: 450;
+  color: #fffbeb;
+  text-shadow:
+    0 1px 6px #0c204e,
+    0 1px 13px #0a265c;
+}
+.sky-deck {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: var(--height);
+  gap: calc(var(--card) * 0.14);
+  position: relative;
+  margin-top: 1.2vh;
+  margin-bottom: 3.9vh;
+  perspective: 1900px;
+}
+.light-trail {
+  width: 100%;
+  height: 140%;
+  left: 0;
+  top: -10%;
+  position: absolute;
+  pointer-events: none;
+  filter: drop-shadow(0 0 3px #ffffc9) drop-shadow(0 0 6px #ffe6a6);
+}
+.tarot {
+  position: relative;
+  display: block;
+  width: var(--card);
+  height: 100%;
+  flex: none;
+  padding: 0;
+  min-height: 0;
+  line-height: 1;
+  transform: translateY(var(--arc)) rotate(var(--turn));
+  transform-origin: 50% 70%;
+  isolation: isolate;
+  transition:
+    transform 0.32s cubic-bezier(0.16, 0.75, 0.3, 1),
+    filter 0.25s;
+  filter: drop-shadow(0 15px 12px #0a163b65);
+  container-type: inline-size;
+  border-radius: 6% / 4%;
+}
+.tarot-face {
+  border-radius: inherit;
+  display: block;
+  position: absolute;
+  inset: 0;
+  background: #0d1b30;
+  overflow: hidden;
+  border: 2px solid #d9b775;
+  box-shadow:
+    inset 0 0 0 2px #281a0e,
+    0 0 0 2px #111d31;
+}
+.tarot .frame {
+  inset: 4px;
+  border-radius: 4.3% / 2.95%;
+  color: #eec680;
+  opacity: 0.95;
+}
+.tarot .painted {
+  height: 102%;
+  top: -5%;
+  background-color: #132848;
+  filter: saturate(0.85) brightness(0.87);
+  transition: filter 0.3s;
+}
+.tarot-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    #07162c4d,
+    #09163006 22%,
+    transparent 44%,
+    #0b1a2f2b 54%,
+    #0b1932fa 71%,
+    #0b1932 78%,
+    #102a45
+  );
+}
+.tarot-number {
+  position: absolute;
+  top: 4.9%;
+  left: 50%;
+  transform: translateX(-50%);
+  display: grid;
+  place-items: center;
+  width: 17.6cqw;
+  height: 17.6cqw;
+  padding-top: 0.085em;
+  font: 600 8.9cqw/1 var(--roman);
+  color: #ffe8b5;
+  text-shadow: 0 1px 1px #0a1837;
+  border-radius: 100%;
+  background: #0c213eee;
+  border: 1.3px solid #ffdf95;
+  box-shadow:
+    0 1px 8px #050d21a8,
+    0 0 0 2px #142645bf;
+}
+.tarot-number::before,
+.tarot-number::after {
+  content: '';
+  position: absolute;
+  left: -6.4cqw;
+  top: calc(50% - 1px);
+  width: 6.1cqw;
+  height: 1px;
+  background: linear-gradient(to left, #ffdfa3, transparent);
+}
+.tarot-number::after {
+  left: auto;
+  right: -6.4cqw;
+  transform: rotate(180deg);
+}
+.tarot-label {
+  position: absolute;
+  left: 4%;
+  width: 92%;
+  top: 65%;
+  min-height: 15%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font: 600 13.3cqw/0.99 var(--serif);
+  letter-spacing: -0.015em;
+  text-shadow: 0 1px 8px #000b;
+  color: #ffefcd;
+  text-wrap: balance;
+}
+.tarot[data-archive='2'] .tarot-label {
+  font-size: 11.8cqw;
+}
+.tarot[data-archive='3'] .tarot-label {
+  font-size: 11.85cqw;
+}
+.tarot-foot {
+  position: absolute;
+  width: 68%;
+  left: 16%;
+  bottom: 6%;
+  min-height: 11%;
+  display: flex;
+  align-items: center;
+  gap: 0.45em;
+  justify-content: center;
+  color: var(--bright);
+  font: 600 7.5cqw/1.1 var(--ui);
+  border-radius: 100px;
+}
+.tarot-foot svg {
+  width: 9.2cqw;
+  height: 9.2cqw;
+}
+.locked .tarot-foot {
+  color: #ebce95;
+  gap: 8.2%;
+  bottom: 6.5%;
+}
+.locked .tarot-foot:before,
+.locked .tarot-foot:after {
+  content: '';
+  width: 25%;
+  height: 1px;
+  background: linear-gradient(to right, transparent, #eaca8b85);
+}
+.locked .tarot-foot:after {
+  transform: rotate(180deg);
+}
+.current {
+  z-index: 1;
+  transform: translateY(calc(var(--arc) - 2.4%)) rotate(var(--turn)) scale(1.058);
+  filter: drop-shadow(0 12px 16px #2120346e);
+}
+.current .tarot-face {
+  border: 2px solid #fff7be;
+  box-shadow:
+    0 0 0 2px #ba7b22,
+    0 0 0 4px #ffed9c,
+    0 0 12px 5px #fff2b8,
+    0 0 28px 9px #ffc64d99;
+}
+.current .painted,
+.tarot.earned .painted {
+  filter: none;
+}
+.current .tarot-shade {
+  background: linear-gradient(transparent 44%, #0d1b2c1f 52%, #091733f7 71%, #0d2340 100%);
+}
+.current .frame {
+  color: #fff4b0;
+  border-color: #ffda77;
+}
+.current .tarot-number {
+  background: linear-gradient(#ffedab, #e9b059);
+  color: #24273b;
+  border-color: #ffffc5;
+  text-shadow: none;
+  box-shadow:
+    0 0 0 2px #af742b,
+    0 0 10px #ffeba680;
+}
+.current .tarot-foot {
+  color: #16213a;
+  font-size: 7.75cqw;
+  background: linear-gradient(180deg, #ffedb4, #f6c46d);
+  border: 1px solid #fff0bb;
+  box-shadow: 0 0.8cqw 0 #9e642b;
+}
+.tarot.earned .tarot-foot {
+  color: #ffdf97;
+}
+.tarot.earned .tarot-number {
+  background: #1a5450;
+}
+.tarot:not(.locked):is(:hover, :focus-visible) {
+  z-index: 2;
+  transform: translateY(calc(var(--arc) - 5.5%)) rotate(0deg) scale(1.082);
+}
+.tarot.locked:is(:hover, :focus-visible) {
+  transform: translateY(calc(var(--arc) - 2%)) rotate(var(--turn));
+}
+.tarot:is(:hover, :focus-visible) .painted {
+  filter: brightness(1.06);
+}
+.glimmers i {
+  position: absolute;
+  width: 12cqw;
+  aspect-ratio: 1;
+  display: block;
+  z-index: 3;
+  pointer-events: none;
+  filter: drop-shadow(0 0 4px #fff7a1);
+  animation: pulse 2.8s ease-in-out infinite;
+}
+.glimmers i:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  clip-path: polygon(50% 0, 60% 39%, 100% 50%, 60% 60%, 50% 100%, 41% 60%, 0 50%, 40% 39%);
+  background: #fff8ca;
+}
+.glimmers i:first-child {
+  left: 14%;
+  top: -4%;
+}
+.glimmers i:nth-child(2) {
+  left: -8%;
+  top: 20%;
+  animation-delay: -1.2s;
+  width: 16cqw;
+}
+.glimmers i:nth-child(3) {
+  right: -7%;
+  bottom: 7%;
+  animation-delay: -2s;
+}
+.glimmers i:last-child {
+  left: -11%;
+  top: 16%;
+  width: 6cqw;
+}
+.sky-status {
+  text-align: center;
+  display: grid;
+  align-content: center;
+  gap: 0.78em;
+  min-height: 60px;
+  text-shadow:
+    0 1px 4px #000c,
+    0 2px 14px #081a3a;
+  letter-spacing: 0.04em;
+  font-weight: 550;
+  font-size: clamp(0.88rem, 1.08vw, 1rem);
+}
+.seals {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  filter: drop-shadow(0 1px 4px #061129);
+  position: relative;
+  gap: 21px;
+  color: #ffe6aa;
+}
+.seals:before,
+.seals:after {
+  content: '';
+  width: 60px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #fbd78f);
+}
+.seals:after {
+  transform: rotate(180deg);
+}
+.seals span {
+  width: 16px;
+  height: 16px;
+  transform: rotate(45deg);
+  border: 1.5px solid var(--gold);
+  background: #142541b3;
+  display: grid;
+  place-items: center;
+  position: relative;
+  box-shadow: inset 0 0 0 2px #172d4e;
+}
+.seals span:not(:last-child):after {
+  content: '';
+  height: 1px;
+  width: 13px;
+  background: #d7b775;
+  position: absolute;
+  left: calc(100% - 5px);
+  top: -6px;
+  transform: rotate(-45deg);
+}
+.seals span svg {
+  opacity: 0;
+  transform: rotate(-45deg);
+}
+.seals span.earned {
+  background: #f8c770;
+  box-shadow: 0 0 12px #ffd97f;
+}
+.seals span.earned svg {
+  opacity: 1;
+  fill: #fff4c3;
+}
+@media (max-width: 1060px) and (min-height: 670px) {
+  .sky-screen {
+    --card: 15.8vw;
+    --height: calc(var(--card) * 1.68);
+  }
+  .tarot-label {
+    font-size: 13.65cqw;
+  }
+  .sky-heading h1 {
+    font-size: clamp(3.5rem, 7.3vw, 5.5rem);
+  }
+}
+@media (min-width: 700px) and (max-aspect-ratio: 1/1) {
+  .sky-screen {
+    --card: min(22vw, 18vh);
+    --height: calc(var(--card) * 1.46);
+    gap: 2.7vh;
+  }
+  .sky-deck {
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    padding-inline: 8vw;
+    gap: 4vw;
+    margin: 0;
+  }
+  .tarot {
+    height: var(--height);
+    --arc: 0% !important;
+    --turn: 0deg !important;
+  }
+  .sky-heading {
+    margin: 0;
+  }
+  .light-trail {
+    display: none;
+  }
+}
+@media (max-width: 699px) and (orientation: portrait) {
+  .sky-screen {
+    --card: min(38vw, 21vh);
+    --height: calc(var(--card) * 1.48);
+    padding: 22px 0 72px;
+    gap: clamp(25px, 5vh, 48px);
+  }
+  .sky-heading {
+    margin: 0;
+  }
+  .sky-heading h1 {
+    font-size: clamp(2.85rem, 11vw, 4.4rem);
+    margin: 0.06em 0 0.18em;
+  }
+  .sky-heading p {
+    font-size: 0.94rem;
+  }
+  .flourish {
+    font-size: 0.74rem;
+  }
+  .sky-deck {
+    flex-wrap: wrap;
+    width: 100%;
+    height: auto;
+    gap: 6vw;
+    margin: 0;
+  }
+  .tarot {
+    height: var(--height);
+    --turn: 0deg !important;
+    --arc: 0% !important;
+  }
+  .light-trail {
+    display: none;
+  }
+  .tarot-foot {
+    font-size: max(0.8rem, 7.75cqw);
+  }
+  .sky-status {
+    margin-top: -0.5em;
+  }
+  .loc-sky .wash {
+    background: linear-gradient(#08152f99, #091e3857 28%, #091e3830 60%, #071b3ad4 90%, #081931);
+  }
+}
+@media (max-height: 640px) and (orientation: landscape) {
+  .sky-screen {
+    --card: min(15.25vw, 24.5vh);
+    --height: calc(var(--card) * 1.47);
+    padding-bottom: 2vh;
+  }
+  .sky-heading h1 {
+    font-size: min(6.2vw, 9vh);
+    margin: 0.04em 0 0.06em;
+  }
+  .sky-heading p {
+    font-size: 0.9rem;
+  }
+  .flourish {
+    font-size: 0.68rem;
+  }
+  .sky-status {
+    font-size: 0.8rem;
+    min-height: 35px;
+    gap: 0.52rem;
+  }
+  .sky-deck {
+    margin: 0 0 3vh;
+  }
+  .seals span {
+    width: 13px;
+    height: 13px;
+  }
+  .seals svg {
+    width: 10px;
+    height: 10px;
+  }
+}
+@media (max-height: 490px) and (orientation: landscape) {
+  .sky-screen {
+    --card: min(15.7vw, 29vh);
+    --height: calc(var(--card) * 1.45);
+    padding-bottom: 1.5vh;
+    align-content: space-evenly;
+  }
+  .sky-heading {
+    margin-top: -3.5vh;
+  }
+  .flourish {
+    font-size: 10px;
+  }
+  .sky-heading h1 {
+    font-size: 9.6vh;
+  }
+  .sky-heading p {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  .tarot-label {
+    font-weight: 700;
+  }
+  .tarot-number {
+    font-size: 10.5cqw;
+  }
+  .current .tarot-foot {
+    font-size: 9cqw;
+  }
+  .footlinks {
+    bottom: 3px;
+  }
+  .footlinks button {
+    font-size: 0.8rem;
+  }
+  .sky-status {
+    font-size: 0.78rem;
+  }
+  .sky-status .action {
+    font-size: 0.85rem;
+    min-height: 39px;
+  }
+}
+
+@media (max-width: 699px) and (orientation: portrait) {
+  .sky-screen {
+    --card: min(37vw, 20vh);
+  }
+  .loc-sky .backdrop,
+  .loc-sky .wash {
+    position: absolute;
+    height: 100%;
+  }
+  .loc-sky {
+    position: relative;
+  }
+}
+/* Hover may brighten a card in reduced-motion mode but never moves the target. */
+:root[data-motion='false'] .tarot:is(:hover, :focus-visible) {
+  transform: translateY(var(--arc)) rotate(var(--turn));
+}
+:root[data-motion='false'] .tarot.current:is(:hover, :focus-visible) {
+  transform: translateY(calc(var(--arc) - 2.4%)) rotate(var(--turn)) scale(1.058);
+}

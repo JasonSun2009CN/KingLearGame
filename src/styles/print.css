@@ -1,0 +1,124 @@
+.print-pack {
+  display: none;
+}
+@page {
+  size: A4 portrait;
+  margin: 16mm 16mm 18mm;
+}
+@media print {
+  :root,
+  html:root[data-large='true'] {
+    color-scheme: light;
+    background: white;
+    font-size: 11pt;
+  }
+  body,
+  body:has(dialog[open]) {
+    overflow: visible;
+    background: none;
+    color: #16263c;
+    min-width: 0;
+  }
+  #root {
+    isolation: auto;
+  }
+  .game,
+  dialog,
+  dialog[open],
+  dialog::backdrop,
+  .dialog[open] {
+    display: none !important;
+    visibility: hidden !important;
+  }
+  .print-pack {
+    display: block;
+    color: #11233a;
+    font-size: 10.5pt;
+    font-family: 'DM Sans', sans-serif;
+  }
+  .print-section + .print-section {
+    break-before: page;
+  }
+  .print-section header,
+  .print-section footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 10pt;
+    line-height: 1.4;
+    font-size: 9pt;
+    letter-spacing: 0.04em;
+    font-weight: 600;
+    padding-bottom: 6pt;
+    color: #725129;
+    border-bottom: 1pt solid #c5a578;
+  }
+  .print-section footer {
+    margin-top: 13pt;
+    border-top: 1pt solid #c5a578;
+    border-bottom: 0;
+    padding-top: 7pt;
+    letter-spacing: 0;
+  }
+  .print-section h1,
+  .print-section h2,
+  .print-section h3,
+  .print-section .kind {
+    break-after: avoid;
+  }
+  .print-section h1 {
+    font-size: 27pt;
+    line-height: 1.15;
+    margin: 9pt 0 5pt;
+  }
+  .print-section h2 {
+    font-size: 16pt;
+    margin: 8pt 0 3pt;
+  }
+  .print-section h3 {
+    font-size: 14pt;
+    margin: 8pt 0 2pt;
+  }
+  .print-section p {
+    line-height: 1.4;
+    widows: 2;
+    orphans: 2;
+  }
+  .print-section p + p {
+    margin-top: 3pt;
+  }
+  .print-section article {
+    break-inside: avoid;
+    border-top: 1px solid #d0c3aa;
+    padding-top: 2pt;
+    margin-top: 10pt;
+  }
+  .print-section .chain-summary {
+    padding: 9pt 0 0;
+  }
+  .print-section .chain-summary h3 {
+    margin-top: 0;
+  }
+  .print-section .kind {
+    font-size: 8pt;
+  }
+  .print-section .quote {
+    padding: 0 8pt;
+    margin: 5pt 0;
+  }
+  .print-section blockquote,
+  .print-section .quote blockquote {
+    font: 500 12pt/1.23 var(--reading);
+    margin: 4pt 0;
+    color: #1f3a54;
+  }
+  .print-section figcaption,
+  .print-section small {
+    font: 600 8.5pt var(--ui);
+    color: #64411b;
+    margin: 2pt 0;
+  }
+  .written {
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+  }
+}

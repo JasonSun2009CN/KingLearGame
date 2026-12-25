@@ -1,0 +1,698 @@
+[
+  {
+    "id": "a",
+    "title": "In the Corridor",
+    "setting": "The palace corridor",
+    "focus": "Who gets to tell a son’s story?",
+    "cast": [
+      "Gloucester",
+      "Edmund",
+      "Kent"
+    ],
+    "intro": "You arrive unseen in Lear’s palace. Two earls discuss a kingdom about to be divided. A young man stands within earshot.",
+    "lines": [
+      [
+        "dukedoms",
+        "Kent thought Lear preferred Albany to Cornwall. Both dukes are married to Lear’s daughters."
+      ],
+      [
+        "son",
+        "Kent turns from politics to the young man beside Gloucester."
+      ],
+      [
+        "blush",
+        "Gloucester says that admitting Edmund is his son used to embarrass him. Now he is hardened to it."
+      ],
+      [
+        "law",
+        "Gloucester says his older son, Edgar, was born within marriage. He insists that he loves the two equally."
+      ],
+      [
+        "!",
+        ""
+      ],
+      [
+        "name",
+        "Only now does Gloucester bring Edmund directly into the conversation."
+      ],
+      [
+        "serve",
+        "Edmund politely offers Kent his service."
+      ],
+      [
+        "meet",
+        "Kent welcomes Edmund and hopes to know him better."
+      ],
+      [
+        "deserving",
+        "Edmund promises to work to earn that regard."
+      ],
+      [
+        "away",
+        "Gloucester announces another separation from his son."
+      ],
+      [
+        "king",
+        "The talk stops. Lear is about to enter."
+      ]
+    ],
+    "puzzle": {
+      "type": "tag",
+      "title": "Eavesdrop on Gloucester",
+      "task": "Which word gives away the shame Gloucester once felt?",
+      "intro": "Read the line as if you were Edmund. Tap the revealing word.",
+      "quote": "blush",
+      "target": "blushed",
+      "hint": "Look for the change you could see in his face.",
+      "reveal": "His cheeks once gave his feelings away. The hard sound of brazed suggests that repetition has made the shame easier for the father to bear. Imagine the cost to the son."
+    },
+    "people": {
+      "Gloucester": "He says he loves both sons equally, yet tells a stranger about Edmund’s birth before introducing him. How might a laugh land on the person being discussed?",
+      "Kent": "Kent moves quickly from a political question to a family one. The two subjects will be hard to keep apart.",
+      "Edmund": "Watch how little space Edmund gets to speak. His courtesy could be genuine, calculated, or both. We have no aside to settle the question."
+    },
+    "cards": [
+      [
+        "blush",
+        "Language",
+        "A visible shame",
+        "Gloucester",
+        "The movement from blushing to being hardened suggests that Gloucester has learned to live with his embarrassment. Edmund still has to stand there and hear it."
+      ],
+      [
+        "law",
+        "Theme",
+        "A place in the family",
+        "Gloucester",
+        "Legal language divides the brothers by birth even as Gloucester insists on equal affection. A family hierarchy is audible before Lear appears."
+      ],
+      [
+        "deserving",
+        "Character",
+        "Edmund’s courtesy",
+        "Edmund",
+        "The promise to earn regard gives Edmund a tactful reply. An actor could pause before it to suggest how much self-control politeness takes."
+      ],
+      [
+        "away",
+        "Quotation",
+        "Sent away again",
+        "Kent",
+        "Nine years of absence become a single casual remark. Again gives the father’s control over his son’s movements a disturbing sense of routine."
+      ]
+    ],
+    "summary": "Gloucester discusses Edmund’s birth in front of him, insists he loves both sons equally and announces that Edmund will be sent away again.",
+    "methods": [
+      "Prose",
+      "Juxtaposition",
+      "Legal diction"
+    ],
+    "themes": [
+      "Birth and status",
+      "Fathers and sons"
+    ],
+    "context": "A son born outside marriage could face serious barriers to inheritance. Gloucester’s casual distinction between his sons therefore has material force.",
+    "transfer": {
+      "prompt": "How might the word blushed affect an audience watching Edmund?",
+      "model": "Blushed makes the father’s past shame visible. Because Edmund is on stage to hear about it, the audience may feel the embarrassment Gloucester claims to have outgrown.",
+      "criteria": [
+        "Linked the word to shame",
+        "Explained the effect of Edmund’s presence"
+      ]
+    }
+  },
+  {
+    "id": "b",
+    "title": "The Division",
+    "setting": "The throne room",
+    "focus": "Why turn a map into a test of love?",
+    "cast": [
+      "Goneril",
+      "Lear",
+      "Regan",
+      "Cordelia"
+    ],
+    "intro": "Gloucester and Edmund leave to fetch two suitors. Lear takes the floor before his daughters and the court.",
+    "lines": [
+      [
+        "purpose",
+        "Lear is about to reveal a plan he has kept private. The audience can also hear a more ominous meaning."
+      ],
+      [
+        "map",
+        "He orders a map and announces a division into three parts."
+      ],
+      [
+        "!",
+        ""
+      ],
+      [
+        "age",
+        "He wants younger shoulders to carry the work of government."
+      ],
+      [
+        "strife",
+        "Lear hopes that settling the dowries now will prevent a future quarrel."
+      ],
+      [
+        "most",
+        "He makes the daughters declare their love in public."
+      ],
+      [
+        "bounty",
+        "The daughter who proves most deserving stands to receive the greatest reward."
+      ],
+      [
+        "first",
+        "Lear sets the order. The eldest daughter must speak first."
+      ]
+    ],
+    "puzzle": {
+      "type": "divide",
+      "title": "Divide the kingdom",
+      "task": "Trace both divisions on Lear’s map.",
+      "intro": "Tap the two dotted boundaries. The regions are symbolic. The daughters have yet to speak.",
+      "hint": "Tap the other boundary to make three portions.",
+      "reveal": "The map is in three pieces before a word of praise is spoken. Does Lear want an honest answer, or a public endorsement of a plan he has already made?"
+    },
+    "people": {
+      "Lear": "He hopes to set aside political burdens and prevent future disputes. Listen for the confidence with which he scripts other people’s responses.",
+      "Goneril": "Going first lets her set a standard for praise. It also means speaking before she can hear what will satisfy Lear.",
+      "Regan": "Speaking second offers a tactical advantage. She can praise her sister’s answer and then surpass it.",
+      "Cordelia": "Her father has saved her for last. A public place of honour can also be a trap if he expects a particular answer."
+    },
+    "cards": [
+      [
+        "purpose",
+        "Language",
+        "A darker purpose",
+        "Lear",
+        "Darker can mean less public. On a tragic stage the same adjective can also make an orderly announcement sound like a warning."
+      ],
+      [
+        "map",
+        "Quotation",
+        "The map as a prop",
+        "Goneril",
+        "The imperative summons a physical prop. The completed action in have divided makes the competition look rehearsed before the daughters speak."
+      ],
+      [
+        "strife",
+        "Character",
+        "Lear’s intention",
+        "Regan",
+        "The hope of preventing conflict complicates an account based entirely on vanity. It is tragically ironic that his precautions start a quarrel."
+      ],
+      [
+        "most",
+        "Theme",
+        "Love in competition",
+        "Cordelia",
+        "The superlative most requires a winner. Lear’s question turns three family relationships into a public contest with a material prize."
+      ]
+    ],
+    "summary": "Lear unveils a three-part division, hopes to avoid future conflict and asks his daughters to compete in public for the greatest share.",
+    "methods": [
+      "Stage prop",
+      "Superlative",
+      "Dramatic irony"
+    ],
+    "themes": [
+      "Authority",
+      "Public performance"
+    ],
+    "context": "James wanted closer union between his kingdoms. At the recorded court performance in 1606, Lear’s map could have made the danger of division especially vivid.",
+    "transfer": {
+      "prompt": "What is troubling about the word most in Lear’s question?",
+      "model": "Most demands a ranking. Once the map is on stage, the daughters have a reason to make their speeches bigger than their feelings, because winning carries a reward in land.",
+      "criteria": [
+        "Named a comparison or superlative",
+        "Connected the language to land or performance"
+      ]
+    }
+  },
+  {
+    "id": "c",
+    "title": "Nothing",
+    "setting": "The love test",
+    "focus": "What can silence say that praise cannot?",
+    "cast": [
+      "Goneril",
+      "Regan",
+      "Lear",
+      "Cordelia"
+    ],
+    "intro": "Goneril speaks first, Regan watches and Cordelia waits. Listen for the words that only the audience can hear.",
+    "lines": [
+      [
+        "words",
+        "Goneril opens a long speech by saying that words cannot express the scale of her love."
+      ],
+      [
+        "eyesight",
+        "She values Lear above sight, space and freedom."
+      ],
+      [
+        "aside",
+        "In an aside, Cordelia decides that love need not be spoken.",
+        "Aside"
+      ],
+      [
+        "lady",
+        "Lear awards territory to Goneril and her family."
+      ],
+      [
+        "metal",
+        "Regan claims her sister’s qualities and asks for the same valuation."
+      ],
+      [
+        "short",
+        "Then she claims to go further, denying any pleasure outside her father’s love."
+      ],
+      [
+        "tongue",
+        "Cordelia tells the audience that her feelings outstrip her ability to voice them.",
+        "Aside"
+      ],
+      [
+        "draw",
+        "Having rewarded Regan, Lear prompts Cordelia to win an even richer portion."
+      ],
+      [
+        "!",
+        ""
+      ],
+      [
+        "nothing",
+        "Cordelia answers the question without making a bid for extra land."
+      ],
+      [
+        "nothingExclaim",
+        "Lear echoes her first word in shock."
+      ],
+      [
+        "nothingReply",
+        "She holds her ground."
+      ],
+      [
+        "nothingWill",
+        "Lear treats speech as a condition of the gift. He offers another chance."
+      ],
+      [
+        "heave",
+        "Cordelia pictures forcing her feelings into speech as a physical strain."
+      ],
+      [
+        "bond",
+        "She owes her father a daughter’s love. That duty has limits."
+      ],
+      [
+        "husbands",
+        "Cordelia asks how her married sisters can give all their love to one person."
+      ],
+      [
+        "disclaim",
+        "In anger, Lear renounces his responsibilities as her father."
+      ]
+    ],
+    "puzzle": {
+      "type": "choice",
+      "title": "Step into Cordelia’s place",
+      "task": "Lear is waiting. How would you answer?",
+      "intro": "Choose a motive. These are imagined responses. The play will continue on its own course.",
+      "quote": "draw",
+      "options": [
+        "Outdo my sisters to secure the land.",
+        "Ask to speak to my father in private.",
+        "Refuse to compete, even at a cost."
+      ],
+      "outcomes": [
+        "You would protect your inheritance by playing along. Cordelia risks that protection because saying more would reward the test itself.",
+        "You would try to protect Lear’s dignity. Cordelia answers before the whole court, where he may hear honesty as a public challenge.",
+        "Your choice is closest to her refusal. Its brevity protects her integrity but gives Lear little help in understanding it."
+      ],
+      "actual": "nothing",
+      "reveal": "Lear gives her a chance to speak again. She explains her obligations, and he disowns her."
+    },
+    "people": {
+      "Lear": "He offers his youngest the chance of a richer portion. Is this really an open competition if he already knows whom he wants to win?",
+      "Goneril": "A speech about the limits of speech is a clever way to start. How much of it should an audience trust?",
+      "Regan": "She copies her sister’s claim to affection and then raises the stakes. Playing by the rules can mean making them more extreme.",
+      "Cordelia": "The audience has heard her aside. Her father has heard only the public answer. Consider how a pause might widen that gap."
+    },
+    "cards": [
+      [
+        "words",
+        "Language",
+        "Too much for words",
+        "Goneril",
+        "The paradox is theatrical. Goneril claims language fails, then fills the stage with eloquence. Her performance makes exaggeration look profitable."
+      ],
+      [
+        "short",
+        "Character",
+        "Regan raises the stakes",
+        "Regan",
+        "Regan first copies her sister and then declares the praise insufficient. The competitive turn helps drive the test towards impossible extremes."
+      ],
+      [
+        "nothing",
+        "Quotation",
+        "The shortest answer",
+        "Cordelia",
+        "The abrupt first word stops the flow of praise. The respectful address that follows leaves room to hear devotion alongside resistance."
+      ],
+      [
+        "nothingWill",
+        "Theme",
+        "Love as an exchange",
+        "Lear",
+        "Lear repeats nothing as though stating a law of exchange. A lack of public praise will mean a lack of land, so he makes affection a transaction."
+      ]
+    ],
+    "summary": "Goneril and Regan win land with extravagant praise, but Cordelia refuses to compete and Lear publicly disowns her.",
+    "methods": [
+      "Aside",
+      "Hyperbole",
+      "Repetition"
+    ],
+    "themes": [
+      "Love and exchange",
+      "Truth and tact"
+    ],
+    "context": "A daughter might be expected to obey her father and to honour a future husband. Cordelia’s account of competing duties challenges Lear’s demand for undivided love.",
+    "transfer": {
+      "prompt": "What does heave suggest about turning feeling into public speech?",
+      "model": "Heave makes the heart seem heavy enough to lift. Cordelia pictures the required performance as a bodily strain, which helps explain how a short answer can conceal intense feeling.",
+      "criteria": [
+        "Explained the physical image",
+        "Connected the image to sincerity or pressure"
+      ]
+    }
+  },
+  {
+    "id": "d",
+    "title": "Banishment",
+    "setting": "The court turns cold",
+    "focus": "Who can tell a king that he is wrong?",
+    "cast": [
+      "Kent",
+      "Lear",
+      "Cordelia"
+    ],
+    "intro": "Kent tries to interrupt. Lear transfers Cordelia’s share to her sisters’ households and prepares to silence his loyal adviser.",
+    "lines": [
+      [
+        "dragon",
+        "Lear warns Kent not to obstruct his fury."
+      ],
+      [
+        "favourite",
+        "He admits that he had hoped to rest in the care of his favourite daughter."
+      ],
+      [
+        "title",
+        "Lear intends to keep his title and royal honours as he gives away governing power."
+      ],
+      [
+        "flattery",
+        "Kent argues that duty demands speech when flattery has captured authority."
+      ],
+      [
+        "sight",
+        "Lear orders Kent out of his presence."
+      ],
+      [
+        "better",
+        "Kent turns the order to leave into a demand that Lear recognise what is happening."
+      ],
+      [
+        "revoked",
+        "Lear orders Kent into exile and refuses to reconsider."
+      ],
+      [
+        "freedom",
+        "Kent leaves, suggesting that real liberty now lies outside the court."
+      ],
+      [
+        "price",
+        "The suitors enter. Lear presents the disinherited Cordelia as a loss in value."
+      ],
+      [
+        "dowry",
+        "France locates the worth of the marriage in Cordelia herself."
+      ],
+      [
+        "portion",
+        "Burgundy asks for the original settlement in exchange for marriage."
+      ],
+      [
+        "firm",
+        "Lear refuses to restore the dowry."
+      ],
+      [
+        "lose",
+        "Burgundy withdraws his offer."
+      ],
+      [
+        "!",
+        ""
+      ],
+      [
+        "fortune",
+        "Cordelia rejects a man whose attachment depends on money."
+      ],
+      [
+        "poor",
+        "France sees qualities that survive the loss of wealth and royal favour."
+      ],
+      [
+        "queen",
+        "France accepts Cordelia as his queen."
+      ]
+    ],
+    "change": {
+      "at": 8,
+      "cast": [
+        "Burgundy",
+        "Cordelia",
+        "Lear",
+        "France"
+      ]
+    },
+    "puzzle": {
+      "type": "scales",
+      "title": "Weigh the suitors’ values",
+      "task": "Give each suitor the value behind his offer.",
+      "intro": "Listen to the bargains each man makes. Tap a weight to place it on the highlighted pan.",
+      "items": [
+        "Cordelia’s own worth",
+        "The promised land"
+      ],
+      "targets": [
+        "Burgundy",
+        "France"
+      ],
+      "order": [
+        1,
+        0
+      ],
+      "hint": "Burgundy asks for the original portion. What counts as a dowry for France?",
+      "reveal": "Burgundy withdraws when the property disappears. France takes the language of wealth and applies it to Cordelia’s character."
+    },
+    "people": {
+      "Lear": "The king has made a public oath. Changing his mind might now feel like a second public loss of authority.",
+      "Kent": "Kent’s language gets more direct as the personal risk increases. A courtier’s duty to protect the king may require disobeying him.",
+      "Burgundy": "Marriage is a political and financial arrangement for him. When Lear removes the promised property, the terms of the offer collapse.",
+      "France": "He questions how quickly the king’s favourite has lost favour. Even his generous response still uses the language of worth.",
+      "Cordelia": "She wants the suitors to know what she has actually done. When Burgundy withdraws, she delivers her own judgement on him."
+    },
+    "cards": [
+      [
+        "dragon",
+        "Language",
+        "The dragon",
+        "Lear",
+        "The threatening metaphor turns advice into an approach to a dangerous creature. Speaking of himself at a distance makes his anger sound like a force no one can question."
+      ],
+      [
+        "better",
+        "Quotation",
+        "A command to see",
+        "Kent",
+        "Kent gives an imperative back to his king. His answer turns literal sight into judgement and makes disagreement a form of loyalty."
+      ],
+      [
+        "portion",
+        "Character",
+        "Burgundy’s condition",
+        "Burgundy",
+        "The demand for the promised portion comes before the offer of a hand. That syntax makes property a condition of marriage."
+      ],
+      [
+        "poor",
+        "Theme",
+        "A different kind of wealth",
+        "France",
+        "The paired opposites rich and poor measure material loss against personal worth. France can see value that Lear’s public verdict has missed."
+      ]
+    ],
+    "summary": "Lear banishes Kent for intervening, Burgundy withdraws without a dowry, and France accepts Cordelia as his queen.",
+    "methods": [
+      "Metaphor",
+      "Imperative",
+      "Paradox"
+    ],
+    "themes": [
+      "Sight and judgement",
+      "Loyalty",
+      "Value"
+    ],
+    "context": "If a king’s authority comes from God, publicly commanding him carries particular danger. Kent makes the opposite risk clear too. Silence might let a monarch harm himself.",
+    "transfer": {
+      "prompt": "How does Kent’s verb See make his loyalty dangerous?",
+      "model": "See is an imperative addressed to a king. Kent tries to restore Lear’s judgement, but by giving his ruler an order in public he makes loyal advice sound like a challenge to royal power.",
+      "criteria": [
+        "Identified the imperative",
+        "Explained why public loyalty looks risky"
+      ]
+    }
+  },
+  {
+    "id": "e",
+    "title": "The Sisters",
+    "setting": "An emptied hall",
+    "focus": "What changes when Lear leaves?",
+    "cast": [
+      "Cordelia",
+      "Goneril",
+      "Regan"
+    ],
+    "intro": "Lear leaves without blessing Cordelia. Before she goes with France, Cordelia turns to the sisters who will look after their father.",
+    "lines": [
+      [
+        "use",
+        "Cordelia asks her sisters to treat their father well."
+      ],
+      [
+        "prescribe",
+        "Regan refuses to take instructions from her younger sister."
+      ],
+      [
+        "time",
+        "Cordelia predicts that hidden cunning will eventually be exposed. She leaves with France."
+      ],
+      [
+        "changes",
+        "Alone with Regan, Goneril turns to their father’s unpredictable behaviour."
+      ],
+      [
+        "judgement",
+        "Goneril criticises the decision to reject his favourite child."
+      ],
+      [
+        "slender",
+        "Regan sees limited self-knowledge as a lifelong problem, made worse by age."
+      ],
+      [
+        "!",
+        ""
+      ],
+      [
+        "starts",
+        "Regan uses Kent’s banishment as evidence of the outbursts they may face."
+      ],
+      [
+        "together",
+        "Goneril presses for joint action."
+      ],
+      [
+        "think",
+        "Regan wants further thought."
+      ],
+      [
+        "heat",
+        "Goneril insists that the sisters act while the moment is still hot."
+      ]
+    ],
+    "change": {
+      "at": 3,
+      "cast": [
+        "Goneril",
+        "Regan"
+      ]
+    },
+    "puzzle": {
+      "type": "compare",
+      "title": "Public praise, private plans",
+      "task": "Which two lines belong to the sisters’ private conversation?",
+      "intro": "Choose two extracts. Think about who is still listening.",
+      "quotes": [
+        "words",
+        "slender",
+        "metal",
+        "together"
+      ],
+      "order": [
+        1,
+        3
+      ],
+      "hint": "Look for a judgement of Lear and an invitation to cooperate.",
+      "reveal": "Publicly the sisters compete to please Lear. Once he leaves, they judge him and begin to organise together. His treatment of Kent gives their anxiety some grounds."
+    },
+    "people": {
+      "Cordelia": "She warns that time will expose concealed faults. Her exit leaves the audience in a position Lear no longer occupies.",
+      "Goneril": "Urgency matters to her. A king who has surrendered government but retained a royal following may still be difficult to manage.",
+      "Regan": "She notices a much older fault in her father. Her insight may be accurate even if she intends to use it to her advantage."
+    },
+    "cards": [
+      [
+        "changes",
+        "Theme",
+        "Public and private",
+        "Goneril",
+        "The stage empties and praise gives way to diagnosis. The contrast invites the audience to reconsider the trust Lear placed in public language."
+      ],
+      [
+        "slender",
+        "Quotation",
+        "Knowing oneself",
+        "Regan",
+        "Ever extends the judgement across Lear’s life. Slenderly shrinks his capacity to understand himself, even before old age enters the picture."
+      ],
+      [
+        "starts",
+        "Character",
+        "Regan’s evidence",
+        "Regan",
+        "Regan can point to Kent’s exile as evidence of real danger. The line makes room for self-protection as well as ambition."
+      ],
+      [
+        "heat",
+        "Language",
+        "Pressure to act",
+        "Goneril",
+        "The modal verb must makes action sound compulsory. Heat compresses the time for reflection and hints that the sisters may repeat Lear’s haste."
+      ]
+    ],
+    "summary": "After Cordelia departs, the sisters privately question Lear’s judgement and Goneril urges them to act together quickly.",
+    "methods": [
+      "Stage exits",
+      "Modal verb",
+      "Contrast"
+    ],
+    "themes": [
+      "Self-knowledge",
+      "Calculation"
+    ],
+    "context": "Speaking against a ruler could be dangerous. The privacy created by Lear’s exit gives the sisters freedom to express a judgement Kent has just been punished for making openly.",
+    "transfer": {
+      "prompt": "What difference does ever make to Regan’s judgement of Lear?",
+      "model": "Ever stretches the criticism back across Lear’s life. Regan’s account moves from the infirmity of age to an enduring failure of self-knowledge, making the love test look like part of a pattern.",
+      "criteria": [
+        "Explained the time span",
+        "Connected self-knowledge to the love test"
+      ]
+    }
+  }
+]

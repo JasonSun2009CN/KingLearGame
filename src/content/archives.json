@@ -1,0 +1,129 @@
+[
+  {
+    "title": "Shakespeare",
+    "subtitle": "From Stratford to court",
+    "intro": "William Shakespeare was born in Stratford-upon-Avon in 1564. His acting company became the King’s Men when James I became its patron in 1603. Shakespeare died in 1616.",
+    "task": "Tap the events from earliest to latest.",
+    "type": "order",
+    "labels": [
+      "1564",
+      "1603",
+      "1616"
+    ],
+    "items": [
+      "The company becomes the King’s Men",
+      "Shakespeare dies",
+      "Shakespeare is born"
+    ],
+    "order": [
+      2,
+      0,
+      1
+    ],
+    "hint": "Start with Shakespeare’s birth. Royal patronage comes during his working life.",
+    "link": "Imagine staging a play about a king’s mistakes for the very king who supports your company. Would the story sound like a warning?"
+  },
+  {
+    "title": "King James",
+    "subtitle": "One crown, two kingdoms",
+    "intro": "In 1603, James VI of Scotland became James I of England. The kingdoms shared a monarch but kept separate parliaments. James wanted a fuller political union.",
+    "task": "Compare the two maps. Which shows James’s ambition?",
+    "type": "map",
+    "views": [
+      {
+        "label": "In 1603",
+        "text": "Two kingdoms with a shared monarch. The border still divides their political institutions."
+      },
+      {
+        "label": "James’s aim",
+        "text": "The same monarch would govern a single, united state. James could not secure that agreement."
+      }
+    ],
+    "options": [
+      "One united state",
+      "Two kingdoms with one monarch"
+    ],
+    "answer": 0,
+    "hint": "Sharing a monarch was already real in 1603. James wanted to take union further.",
+    "link": "A king who hoped to unite his territories watched Lear take one kingdom apart. That tension gives a family quarrel a political edge."
+  },
+  {
+    "title": "Ideas of the Age",
+    "subtitle": "Who answers to whom?",
+    "intro": "The Great Chain of Being imagined creation in ranks. James defended divine right, the belief that royal authority came from God. Fathers also expected obedience at home.",
+    "task": "Put these roles in order of public authority, highest first.",
+    "type": "order",
+    "labels": [
+      "Monarch",
+      "Noble",
+      "Servant"
+    ],
+    "items": [
+      "Oswald, a steward",
+      "Lear, king of Britain",
+      "Kent, an earl"
+    ],
+    "order": [
+      1,
+      2,
+      0
+    ],
+    "hint": "The king outranks an earl. A steward serves a household.",
+    "link": "Lear speaks both as king and as father. When Cordelia refuses his test, people in court may hear two kinds of disobedience at once."
+  },
+  {
+    "title": "Jacobean English",
+    "subtitle": "Hear the difference",
+    "intro": "The language of James’s reign was Early Modern English. Thou might signal closeness or contempt, while you could show respect. Verse has patterned lines. Prose runs like ordinary speech.",
+    "task": "Choose an old form, then its modern meaning.",
+    "type": "match",
+    "items": [
+      "thou",
+      "hath",
+      "doth",
+      "thy"
+    ],
+    "matches": [
+      "you (singular)",
+      "has",
+      "does",
+      "your"
+    ],
+    "order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "hint": "The verb forms end in -th. Look for a pronoun, a possessive and two verbs.",
+    "link": "Listen for the shift from the courtiers’ conversational prose to Lear’s ceremonial verse. The change in rhythm helps announce a public performance."
+  },
+  {
+    "title": "The Play",
+    "subtitle": "One play, two early texts",
+    "intro": "Shakespeare probably wrote King Lear in 1605–06. A performance for James at Whitehall on 26 December 1606 is the first we can document.",
+    "type": "books",
+    "task": "Turn the page to compare the two printed versions.",
+    "views": [
+      {
+        "label": "The Quarto",
+        "year": "1608",
+        "text": "The first printing presents Lear’s story as a history. It includes a scene about Cordelia hearing news of her father."
+      },
+      {
+        "label": "The Folio",
+        "year": "1623",
+        "text": "The First Folio presents Lear as a tragedy. It leaves out that scene and includes lines absent from the Quarto."
+      }
+    ],
+    "prompt": "Why can lines vary across modern editions?",
+    "options": [
+      "Shakespeare wrote only in prose",
+      "The early texts differ",
+      "The Folio appeared first"
+    ],
+    "answer": 1,
+    "hint": "Compare the scenes and lines each early text includes.",
+    "link": "Use the wording in your set edition for class. The play extracts here follow your NoSweatShakespeare PDF, with its page numbers."
+  }
+]

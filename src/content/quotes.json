@@ -1,0 +1,332 @@
+{
+  "dukedoms": [
+    "Kent",
+    2,
+    "I thought the king had more affected the Duke of Albany than Cornwall."
+  ],
+  "son": [
+    "Kent",
+    2,
+    "Is not this your son, my lord?"
+  ],
+  "blush": [
+    "Gloucester",
+    2,
+    "I have so often blushed to acknowledge him, that now I am brazed to it."
+  ],
+  "law": [
+    "Gloucester",
+    2,
+    "But I have, sir, a son by order of law, some year elder than this, who yet is no dearer in my account:"
+  ],
+  "name": [
+    "Gloucester",
+    2,
+    "Do you know this noble gentleman, Edmund?"
+  ],
+  "serve": [
+    "Edmund",
+    3,
+    "My services to your lordship."
+  ],
+  "meet": [
+    "Kent",
+    3,
+    "I must love you, and sue to know you better."
+  ],
+  "deserving": [
+    "Edmund",
+    3,
+    "Sir, I shall study deserving."
+  ],
+  "away": [
+    "Gloucester",
+    3,
+    "He hath been out nine years, and away he shall again."
+  ],
+  "king": [
+    "Gloucester",
+    3,
+    "The king is coming."
+  ],
+  "purpose": [
+    "Lear",
+    3,
+    "Meantime we shall express our darker purpose."
+  ],
+  "map": [
+    "Lear",
+    3,
+    "Give me the map there. Know that we have divided\nIn three our kingdom:"
+  ],
+  "age": [
+    "Lear",
+    3,
+    "To shake all cares and business from our age;"
+  ],
+  "strife": [
+    "Lear",
+    3,
+    "that future strife\nMay be prevented now."
+  ],
+  "most": [
+    "Lear",
+    3,
+    "Which of you shall we say doth love us most?"
+  ],
+  "bounty": [
+    "Lear",
+    3,
+    "That we our largest bounty may extend\nWhere nature doth with merit challenge."
+  ],
+  "first": [
+    "Lear",
+    3,
+    "Goneril,\nOur eldest-born, speak first."
+  ],
+  "words": [
+    "Goneril",
+    4,
+    "Sir, I love you more than words can wield the matter;"
+  ],
+  "eyesight": [
+    "Goneril",
+    4,
+    "Dearer than eye-sight, space, and liberty;"
+  ],
+  "aside": [
+    "Cordelia",
+    4,
+    "What shall Cordelia do?\nLove, and be silent."
+  ],
+  "lady": [
+    "Lear",
+    4,
+    "We make thee lady:"
+  ],
+  "metal": [
+    "Regan",
+    4,
+    "Sir, I am made\nOf the self-same metal that my sister is,\nAnd prize me at her worth."
+  ],
+  "short": [
+    "Regan",
+    4,
+    "Only she comes too short: that I profess\nMyself an enemy to all other joys,"
+  ],
+  "tongue": [
+    "Cordelia",
+    4,
+    "my love's\nMore richer than my tongue."
+  ],
+  "draw": [
+    "Lear",
+    4,
+    "what can you say to draw\nA third more opulent than your sisters? Speak."
+  ],
+  "nothing": [
+    "Cordelia",
+    4,
+    "Nothing, my lord."
+  ],
+  "nothingExclaim": [
+    "Lear",
+    5,
+    "Nothing!"
+  ],
+  "nothingReply": [
+    "Cordelia",
+    5,
+    "Nothing."
+  ],
+  "nothingWill": [
+    "Lear",
+    5,
+    "Nothing will come of nothing: speak again."
+  ],
+  "heave": [
+    "Cordelia",
+    5,
+    "Unhappy that I am, I cannot heave\nMy heart into my mouth:"
+  ],
+  "bond": [
+    "Cordelia",
+    5,
+    "I love your majesty\nAccording to my bond; nor more nor less."
+  ],
+  "mend": [
+    "Lear",
+    5,
+    "mend your speech a little,\nLest it may mar your fortunes."
+  ],
+  "husbands": [
+    "Cordelia",
+    5,
+    "Why have my sisters husbands, if they say\nThey love you all?"
+  ],
+  "true": [
+    "Cordelia",
+    5,
+    "So young, my lord, and true."
+  ],
+  "disclaim": [
+    "Lear",
+    5,
+    "Here I disclaim all my paternal care,"
+  ],
+  "dragon": [
+    "Lear",
+    6,
+    "Come not between the dragon and his wrath."
+  ],
+  "favourite": [
+    "Lear",
+    6,
+    "I loved her most, and thought to set my rest\nOn her kind nursery."
+  ],
+  "power": [
+    "Lear",
+    6,
+    "I do invest you jointly with my power,"
+  ],
+  "title": [
+    "Lear",
+    6,
+    "Only we still retain\nThe name, and all the additions to a king;"
+  ],
+  "flattery": [
+    "Kent",
+    6,
+    "Think'st thou that duty shall have dread to speak,\nWhen power to flattery bows?"
+  ],
+  "sight": [
+    "Lear",
+    7,
+    "Out of my sight!"
+  ],
+  "better": [
+    "Kent",
+    7,
+    "See better, Lear; and let me still remain\nThe true blank of thine eye."
+  ],
+  "physician": [
+    "Kent",
+    7,
+    "Kill thy physician, and the fee bestow\nUpon thy foul disease."
+  ],
+  "revoked": [
+    "Lear",
+    8,
+    "This shall not be revoked."
+  ],
+  "freedom": [
+    "Kent",
+    8,
+    "Freedom lives hence, and banishment is here."
+  ],
+  "offer": [
+    "Burgundy",
+    8,
+    "I crave no more than what your highness offer'd,\nNor will you tender less."
+  ],
+  "price": [
+    "Lear",
+    9,
+    "But now her price is fall'n."
+  ],
+  "love": [
+    "France",
+    10,
+    "Love's not love\nWhen it is mingled with regards that stand\nAloof from the entire point."
+  ],
+  "dowry": [
+    "France",
+    10,
+    "She is herself a dowry."
+  ],
+  "portion": [
+    "Burgundy",
+    10,
+    "Give but that portion which yourself proposed,\nAnd here I take Cordelia by the hand,"
+  ],
+  "firm": [
+    "Lear",
+    10,
+    "Nothing: I have sworn; I am firm."
+  ],
+  "lose": [
+    "Burgundy",
+    10,
+    "I am sorry, then, you have so lost a father\nThat you must lose a husband."
+  ],
+  "fortune": [
+    "Cordelia",
+    10,
+    "Since that respects of fortune are his love,\nI shall not be his wife."
+  ],
+  "poor": [
+    "France",
+    10,
+    "Fairest Cordelia, that art most rich, being poor;\nMost choice, forsaken; and most loved, despised!"
+  ],
+  "queen": [
+    "France",
+    10,
+    "Thy dowerless daughter, king, thrown to my chance,\nIs queen of us, of ours, and our fair France:"
+  ],
+  "use": [
+    "Cordelia",
+    11,
+    "Use well our father:"
+  ],
+  "prescribe": [
+    "Regan",
+    11,
+    "Prescribe not us our duties."
+  ],
+  "time": [
+    "Cordelia",
+    11,
+    "Time shall unfold what plaited cunning hides:"
+  ],
+  "changes": [
+    "Goneril",
+    12,
+    "You see how full of changes his age is;"
+  ],
+  "judgement": [
+    "Goneril",
+    12,
+    "with what poor judgment he hath now cast her off appears too grossly."
+  ],
+  "slender": [
+    "Regan",
+    12,
+    "'Tis the infirmity of his age: yet he hath ever but slenderly known himself."
+  ],
+  "rash": [
+    "Goneril",
+    12,
+    "The best and soundest of his time hath been but rash;"
+  ],
+  "starts": [
+    "Regan",
+    12,
+    "Such unconstant starts are we like to have from him as this of Kent's banishment."
+  ],
+  "together": [
+    "Goneril",
+    12,
+    "Pray you, let's hit together:"
+  ],
+  "think": [
+    "Regan",
+    12,
+    "We shall further think on't."
+  ],
+  "heat": [
+    "Goneril",
+    12,
+    "We must do something, and i' the heat."
+  ]
+}

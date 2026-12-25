@@ -1,0 +1,230 @@
+[
+  {
+    "id": "p1",
+    "prompt": "Who became the patron of Shakespeare’s company in 1603?",
+    "options": [
+      "Elizabeth I",
+      "James I",
+      "An earl in Lear’s court"
+    ],
+    "answer": 1,
+    "explanation": "James’s patronage made the company the King’s Men. The political stakes of performing a king’s mistakes were unusually close to home."
+  },
+  {
+    "id": "p2",
+    "prompt": "What would make Lear’s opening plan striking for James?",
+    "options": [
+      "Lear hoped to unite England and Scotland.",
+      "James wanted closer union while Lear divides a kingdom.",
+      "James had already created a single parliament in 1603."
+    ],
+    "answer": 1,
+    "explanation": "James held both crowns and sought a political union. Lear’s map takes Britain in the opposite direction."
+  },
+  {
+    "id": "p3",
+    "prompt": "What did the divine right of kings claim?",
+    "options": [
+      "A monarch’s authority came from God.",
+      "A daughter could choose the next king.",
+      "Kings always made wise decisions."
+    ],
+    "answer": 0,
+    "explanation": "Divine right concerns the source of royal authority. It leaves open the question of a ruler’s judgement."
+  },
+  {
+    "id": "p4",
+    "prompt": "In Lear’s love test, what does doth mean?",
+    "options": [
+      "Did",
+      "Has",
+      "Does"
+    ],
+    "answer": 2,
+    "explanation": "Doth is an older third-person singular form of does. Try replacing it aloud when Lear speaks."
+  },
+  {
+    "id": "p5",
+    "prompt": "Which account of the play’s early history is accurate?",
+    "options": [
+      "The Quarto and Folio are identical.",
+      "The Folio was printed before the known court performance.",
+      "A court performance in 1606 precedes both major early printings."
+    ],
+    "answer": 2,
+    "explanation": "The first Quarto appeared in 1608 and the First Folio in 1623. Their texts differ."
+  },
+  {
+    "id": "a1",
+    "prompt": "Who is standing by as Gloucester discusses his son’s birth?",
+    "options": [
+      "Edmund himself",
+      "Edgar alone",
+      "Lear and Cordelia"
+    ],
+    "answer": 0,
+    "explanation": "Kent’s question about the young man triggers an embarrassing account of his birth. Edmund hears it all."
+  },
+  {
+    "id": "a2",
+    "prompt": "Which word turns embarrassment into a visible bodily reaction?",
+    "options": [
+      "deserving",
+      "charge",
+      "blushed"
+    ],
+    "answer": 2,
+    "explanation": "Blushing colours the face. Gloucester then claims he has become hardened to that once-visible shame."
+  },
+  {
+    "id": "a3",
+    "prompt": "Put the opening encounters in stage order.",
+    "options": [
+      "Edmund promises to merit Kent’s regard.",
+      "Kent asks about Gloucester’s son.",
+      "Gloucester announces the king."
+    ],
+    "answer": [
+      1,
+      0,
+      2
+    ],
+    "explanation": "Edmund gets a brief chance to answer after his father has spoken about him. Lear’s arrival cuts the exchange short."
+  },
+  {
+    "id": "b1",
+    "prompt": "What has happened before any daughter answers?",
+    "options": [
+      "Cordelia has married France.",
+      "Lear has already divided the kingdom into three.",
+      "Kent has been banished."
+    ],
+    "answer": 1,
+    "explanation": "The completed action in Lear’s first speech is an important complication. The test can look like a ceremony designed to endorse an existing plan."
+  },
+  {
+    "id": "b2",
+    "prompt": "Which word most clearly turns affection into a ranking?",
+    "options": [
+      "say",
+      "you",
+      "most"
+    ],
+    "answer": 2,
+    "explanation": "The superlative demands a winner. It invites three different relationships to compete on a single scale."
+  },
+  {
+    "id": "b3",
+    "prompt": "Which line gives the strongest evidence that Lear means to avoid conflict?",
+    "options": [
+      "{strife}",
+      "{most}",
+      "{age}"
+    ],
+    "answer": 0,
+    "explanation": "Lear explicitly names conflict prevention. That makes the disorder that follows especially ironic."
+  },
+  {
+    "id": "c1",
+    "prompt": "What does Cordelia’s first public answer most directly challenge?",
+    "options": [
+      "France’s sincerity",
+      "Lear’s attempt to measure love in words",
+      "Kent’s loyalty"
+    ],
+    "answer": 1,
+    "explanation": "Her aside has already revealed love. The refusal breaks the link between public praise and the size of a reward."
+  },
+  {
+    "id": "c2",
+    "prompt": "Which speaker claims that language cannot express her love, then keeps speaking at length?",
+    "options": [
+      "Cordelia",
+      "Regan",
+      "Goneril"
+    ],
+    "answer": 2,
+    "explanation": "Goneril uses an elaborate speech to claim that words are inadequate. The mismatch between claim and performance matters."
+  },
+  {
+    "id": "c3",
+    "prompt": "Why let the audience hear Cordelia’s aside?",
+    "options": [
+      "We know she loves Lear before he hears her refusal.",
+      "It tells the court why she wants more land.",
+      "It makes the king withdraw the love test."
+    ],
+    "answer": 0,
+    "explanation": "An aside can give the audience knowledge withheld from a character. That gap makes Lear’s misreading painfully clear."
+  },
+  {
+    "id": "d1",
+    "prompt": "Kent asks Lear to see better. What is Kent trying to correct?",
+    "options": [
+      "The size of the map",
+      "Lear’s judgement of Cordelia",
+      "The choice of a husband for Regan"
+    ],
+    "answer": 1,
+    "explanation": "Kent turns a command to leave Lear’s sight into a demand for insight. In this court, loyalty can sound like refusal."
+  },
+  {
+    "id": "d2",
+    "prompt": "Which line most clearly makes Cordelia’s own qualities her wealth?",
+    "options": [
+      "{portion}",
+      "{price}",
+      "{dowry}"
+    ],
+    "answer": 2,
+    "explanation": "France makes Cordelia herself the dowry. He keeps the language of property but changes what counts as value."
+  },
+  {
+    "id": "d3",
+    "prompt": "Put the consequences of the love test in order.",
+    "options": [
+      "France accepts Cordelia without land.",
+      "Kent challenges Lear’s judgement.",
+      "Lear banishes Kent."
+    ],
+    "answer": [
+      1,
+      2,
+      0
+    ],
+    "explanation": "Kent speaks against Lear and is sent away before the suitors debate Cordelia’s value."
+  },
+  {
+    "id": "e1",
+    "prompt": "Who says Lear has always had little knowledge of himself?",
+    "options": [
+      "Regan",
+      "Cordelia",
+      "Goneril"
+    ],
+    "answer": 0,
+    "explanation": "Regan treats an apparent failure of old age as part of a lifelong pattern."
+  },
+  {
+    "id": "e2",
+    "prompt": "Which detail best shows the sisters moving from criticism to joint action?",
+    "options": [
+      "{aside}",
+      "{together}",
+      "{starts}"
+    ],
+    "answer": 1,
+    "explanation": "Goneril asks her sister to act with her. A private alliance takes the place of public competition."
+  },
+  {
+    "id": "e3",
+    "prompt": "What is the effect of leaving the two sisters alone on stage?",
+    "options": [
+      "It proves they have always agreed about every issue.",
+      "It lets Lear hear the full plan.",
+      "It exposes a sharp change from public praise to private judgement."
+    ],
+    "answer": 2,
+    "explanation": "The changing audience on stage alters what the sisters can say. Their concern about Lear may have some basis, even as they calculate their next move."
+  }
+]
