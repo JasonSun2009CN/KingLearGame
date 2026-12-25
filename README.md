@@ -42,6 +42,14 @@ The stage uses 59 extracts. The index adds seven for comparison. All extracts co
 
 The intended play time is 25–35 minutes before the extended writing. This estimate still needs a classroom trial. Before using the game for assessment, compare a few passages with the class edition, discuss alternative interpretations and have a teacher review the question bank. A small trial should check time to the first seal, whether learners can recover an omitted card, and how easily they can explain their counterargument. No teacher sign-off or student trial is claimed.
 
+## Publish on GitHub Pages
+
+For the existing branch deployment, select **Deploy from a branch → main → / (root)** under the repository’s **Settings → Pages**. Include both the root `index.html` and `Play King Lear.html` in the commit. The homepage forwards to the portable game using a relative URL, which also works under `/KingLearGame/`.
+
+After editing game code or content, run `npm run package` and commit the regenerated `Play King Lear.html` with the source changes. GitHub Pages serves the already built file. It does not run Vite or compile TSX in this deployment mode. `.nojekyll` keeps this a static deployment.
+
+The Vite source entry is `app/index.html`. `npm run build` still produces `dist/index.html` with separate assets for other static hosts. The source entry should be processed by Vite before publishing.
+
 ## Run from source
 
 Use Node.js 22.12+ or Node.js 24 and npm. The portable file needs neither.
@@ -51,7 +59,7 @@ npm ci
 npm run dev
 ```
 
-Open the local address Vite prints. Use `npm run package` after editing to validate content, type-check, build the hosted version in `dist/` and regenerate the portable file. Use `npm run preview` to check the hosted build locally. Opening the source `index.html` directly skips Vite. Use the portable file for double-click play.
+Open the local address Vite prints. Use `npm run package` after editing to validate content, type-check, build the hosted version in `dist/` and regenerate the portable file. Use `npm run preview` to check the hosted build locally. The root `index.html` opens the portable game. Vite uses `app/index.html` for development and builds.
 
 | Location | Contents |
 | --- | --- |

@@ -2,16 +2,23 @@
 <html lang="en-GB">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#101f38" />
-    <meta name="description" content="Enter Shakespeare’s world, witness the love test and build your argument from the words of King Lear, Act 1 Scene 1." />
-    <link rel="icon" href="./crown.svg" type="image/svg+xml" />
-    <link rel="preload" as="image" href="./art/sky.webp" />
+    <meta http-equiv="refresh" content="0; url=./Play%20King%20Lear.html" />
     <title>King Lear Quest</title>
+    <script>window.location.replace(new URL('./Play%20King%20Lear.html', window.location.href).href)</script>
+    <style>
+      body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #101f38; color: #fff5dc; font: 18px/1.6 Georgia, serif; }
+      main { padding: 24px; text-align: center; }
+      a { display: inline-block; padding: 12px 20px; color: #ffe6ad; }
+      a:focus-visible { outline: 3px solid #ffe6ad; outline-offset: 4px; }
+    </style>
   </head>
   <body>
-    <div id="root"></div>
-    <noscript>To play King Lear Quest, enable JavaScript in your browser.</noscript>
-    <script type="module" src="/src/main.tsx"></script>
+    <main>
+      <h1>King Lear Quest</h1>
+      <p>Opening the game…</p>
+      <a href="./Play%20King%20Lear.html">Play King Lear Quest</a>
+    </main>
   </body>
 </html>

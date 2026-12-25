@@ -7,6 +7,8 @@ import assert from 'node:assert/strict'
 
 const bundle = await build({
   configFile: false,
+  root: 'app',
+  publicDir: '../public',
   base: './',
   plugins: [react()],
   logLevel: 'warn',
